@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dzabbah | Portefolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800 bg-blue-500">
+
+  <!-- Header -->
+  <header class="bg-gray-900 text-white p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">N'GUESSAN <br>D'Zabbah Kouakou Serge Rufin</h1>
+    <nav>
+      <ul class="flex gap-4">
+        <li><a href="#" class="hover:text-gray-400">Accueil</a></li>
+        <li><a href="#" class="hover:text-gray-400">Projets</a></li>
+        <li><a href="#" class="hover:text-gray-400">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-cover bg-center h-64 flex items-center justify-center text-white"
+           style="background-image: url('https://via.placeholder.com/1500x600');">
+    <h2 class="text-4xl md:text-5xl font-bold bg-black bg-opacity-50 p-4 rounded">
+      Bienvenue sur mon portfolio
+    </h2>
+  </section>
+
+    <!-- Skills -->
+  <section class="p-8">
+    <h3 class="text-2xl font-bold mb-4">Mes Compétences</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-gray-100 p-4 text-center rounded shadow">HTML</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">CSS</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">JavaScript</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">React</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">Tailwind CSS</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">LocalStorage</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">Java</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">Python</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">C++</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">Network Security</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">White Hat</div>
+      <div class="bg-gray-100 p-4 text-center rounded shadow">C++</div>
+    </div>
+  </section>
+
+  <!-- Présentation-->
+  <section class="text-center py-16 bg-gray-100">
+    <h2 class="text-3xl md:text-5xl font-bold mb-4">
+      Bonjour, je suis <span class="text-blue-600">D'zabbah Kouakou</span>
+    </h2>
+    <p class="max-w-xl mx-auto text-lg text-gray-600 mb-6">
+      Développeur web spécialisé en HTML, React, Tailwind CSS, JavaScript, localStorage.
+      Je conçois des sites modernes, rapides et optimisés.
+    </p>
+    <a href="#projets" class="bg-blue-600 text-white px-6 py-3 rounded shadow hover:bg-blue-700">
+      Voir mes projets
+    </a>
+  </section>
+  
+
+  <!-- Projects -->
+  <section class="p-8 bg-gray-50">
+    <h3 class="text-2xl font-bold mb-4">Mes Projets</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="/portefolio/PROJET4.jpg" class="w-full" />
+        <div class="p-4">
+          <h4 class="font-bold">Projet 1 – Application de gestion de tâches</h4>
+          <p style="text-align: justify;">Description :<br>
+            Développement d’une application web de type To-Do List permettant aux utilisateurs d’ajouter, modifier, supprimer et filtrer leurs tâches.
+            L’interface, construite avec React et Tailwind CSS, est intuitive et responsive.
+            Les données sont stockées via localStorage pour conserver les tâches entre les sessions.
+            Technologies utilisées : HTML, React, Tailwind CSS, JavaScript, localStorage.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="/portefolio/PROJET2.jpg" class="w-full" />
+        <div class="p-4">
+            <h4 Projet class="font-bold">Projet 2 – Site vitrine pour un restaurant</h4>
+          <p style="text-align: justify;">Description :<br>
+            Création d’un site vitrine moderne et responsive pour un restaurant local.
+            Le site présente le menu, les horaires d’ouverture et intègre un formulaire de réservation.
+            Le design met en valeur les images haute qualité des plats et offre une navigation fluide.
+            Technologies utilisées : HTML5, CSS3, Tailwind CSS, JavaScript.</p>
+        </div>
+      </div>
+      <div class="bg-white rounded shadow overflow-hidden">
+        <img src="/portefolio/PROJET3.jpg" class="w-full" />
+        <div class="p-4">
+          <h4 class="font-bold">Projet 3 – Application météo en temps réel</h4>
+          <p style="text-align: justify;">Description :<br>
+            Application web affichant la météo actuelle et les prévisions pour les jours suivants en fonction de la localisation de l’utilisateur.
+            Les données sont récupérées via l’API OpenWeatherMap et mises à jour dynamiquement.
+            Interface responsive avec un affichage clair des températures, conditions et icônes météo.
+            Technologies utilisées : HTML5, Tailwind CSS, JavaScript, API OpenWeatherMap.</p>
+        </div>
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- Contact Form -->
+  <section class="p-8">
+    <h3 class="text-2xl font-bold mb-4">Contactez-moi</h3>
+    <form class="grid gap-4 max-w-lg">
+      <input type="text" placeholder="Nom" class="p-2 border rounded" />
+      <input type="email" placeholder="Email" class="p-2 border rounded" />
+      <textarea placeholder="Message" class="p-2 border rounded"></textarea>
+      <button class="bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white p-4 text-center">
+    <div class="flex justify-center gap-4 mb-2">
+      <a href="#">🌍</a>
+      <a href="#">🐧</a>
+      <a href="#">🗃️</a>
+    </div>
+    <p>© 2025 dzabbahkouakou. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
