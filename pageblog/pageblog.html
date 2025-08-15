@@ -10,19 +10,19 @@
 
   <!-- Header -->
   <header class="bg-blue-600 text-white p-4 flex justify-between items-center">
-    <h1 class="text-xl font-bold">NDKSR Blog</h1>
+    <h1 href="Catégories" class="text-xl font-bold">NDKSR Blog</h1>
     <nav>
       <ul class="flex gap-4">
-        <li><a href="#" class="hover:underline">Accueil</a></li>
-        <li><a href="#" class="hover:underline">Articles</a></li>
-        <li><a href="#" class="hover:underline">Contact</a></li>
+        <li><a href="#Accueil" class="hover:underline">Accueil</a></li>
+        <li><a href="#Articles" class="hover:underline">Articles</a></li>
+        <li><a href="#Contact" class="hover:underline">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- Featured Posts -->
   <section class="p-8">
-    <h2 class="text-2xl font-bold mb-4">Articles en vedette</h2>
+    <h2 id="Articles" class="text-2xl font-bold mb-4">Articles populaires</h2>
     <div class="grid md:grid-cols-3 gap-6">
       <div class="bg-white shadow rounded overflow-hidden">
         <img src="/pageblog/techno1.jpg" class="w-full" />
@@ -65,7 +65,7 @@
 
   <!-- Categories -->
   <section class="p-8 bg-gray-50">
-    <h2 class="text-2xl font-bold mb-4">Catégories</h2>
+    <h2 id="Catégories" class="text-2xl font-bold mb-4">Catégories</h2>
     <div class="flex flex-wrap gap-2">
       <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full">Technologie</span>
       <span class="bg-green-200 text-green-800 px-3 py-1 rounded-full">Voyage</span>
@@ -79,14 +79,17 @@
     <ul class="space-y-2">
       <li class="flex justify-between border-b pb-2">
         <span>Cuisine indienne</span>
+        <span class="text-gray-500">943 Lectures</span>
         <span class="text-gray-500">15 Mai 2025</span>
       </li>
       <li class="flex justify-between border-b pb-2">
         <span>Destination de voyage Inde</span>
+        <span class="text-gray-500">903 Lectures</span>
         <span class="text-gray-500">14 Février 2025</span>
       </li>
       <li class="flex justify-between border-b pb-2">
         <span>Technologie robotique</span>
+        <span class="text-gray-500">983 Lectures</span>
         <span class="text-gray-500">10 Janvier 2025</span>
       </li>
     </ul>
@@ -102,7 +105,7 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-blue-600 text-white p-4 text-center">
+  <footer id="Contact" class="bg-blue-600 text-white p-4 text-center">
     <div class="flex justify-center gap-4 mb-2">
       <a href="#">🤖</a>
       <a href="#">✈️</a>
